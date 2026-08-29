@@ -1,0 +1,36 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+
+# Node
+node_modules/
+dist/
+build/
+
+# Data (too large / regenerable — keep only normalized/ tracked)
+data/raw_pdfs/*
+!data/raw_pdfs/.gitkeep
+data/raw_html/*
+!data/raw_html/.gitkeep
+chroma_store/
+
+# Env
+.env
+*.env.local
+
+# Model weights — never commit these
+*.gguf
+*.bin
+*.pt
+*.safetensors
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

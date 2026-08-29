@@ -1,0 +1,338 @@
+[
+  {
+    "rule_id": "R001",
+    "scheme_id": "TN001",
+    "attribute": "age",
+    "operator": ">=",
+    "value": "60",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R002",
+    "scheme_id": "TN001",
+    "attribute": "bpl_status",
+    "operator": "=",
+    "value": "yes",
+    "logic_group": 2
+  },
+  {
+    "rule_id": "R003",
+    "scheme_id": "TN001",
+    "attribute": "asset_value",
+    "operator": "<=",
+    "value": "50000",
+    "logic_group": 3
+  },
+  {
+    "rule_id": "R004",
+    "scheme_id": "TN002",
+    "attribute": "marital_status",
+    "operator": "=",
+    "value": "widow",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R005",
+    "scheme_id": "TN002",
+    "attribute": "bpl_status",
+    "operator": "=",
+    "value": "yes",
+    "logic_group": 2
+  },
+  {
+    "rule_id": "R006",
+    "scheme_id": "TN003",
+    "attribute": "disability_percentage",
+    "operator": ">=",
+    "value": "80",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R007",
+    "scheme_id": "TN003",
+    "attribute": "bpl_status",
+    "operator": "=",
+    "value": "yes",
+    "logic_group": 2
+  },
+  {
+    "rule_id": "R008",
+    "scheme_id": "TN004",
+    "attribute": "disability_status",
+    "operator": "=",
+    "value": "yes",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R009",
+    "scheme_id": "TN004",
+    "attribute": "employment_status",
+    "operator": "=",
+    "value": "unemployed",
+    "logic_group": 2
+  },
+  {
+    "rule_id": "R010",
+    "scheme_id": "TN005",
+    "attribute": "marital_status",
+    "operator": "=",
+    "value": "widow",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R011",
+    "scheme_id": "TN005",
+    "attribute": "adult_son_support",
+    "operator": "=",
+    "value": "no",
+    "logic_group": 2
+  },
+  {
+    "rule_id": "R012",
+    "scheme_id": "TN006",
+    "attribute": "occupation",
+    "operator": "=",
+    "value": "farmer",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R013",
+    "scheme_id": "TN006",
+    "attribute": "registered_farmer",
+    "operator": "=",
+    "value": "yes",
+    "logic_group": 2
+  },
+  {
+    "rule_id": "R014",
+    "scheme_id": "TN008",
+    "attribute": "gender",
+    "operator": "=",
+    "value": "female",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R015",
+    "scheme_id": "TN008",
+    "attribute": "education_level",
+    "operator": ">=",
+    "value": "10",
+    "logic_group": 2
+  },
+  {
+    "rule_id": "R016",
+    "scheme_id": "TN008",
+    "attribute": "income_category",
+    "operator": "=",
+    "value": "low",
+    "logic_group": 3
+  },
+  {
+    "rule_id": "R017",
+    "scheme_id": "TN013",
+    "attribute": "num_daughters",
+    "operator": "<=",
+    "value": "2",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R018",
+    "scheme_id": "TN013",
+    "attribute": "num_sons",
+    "operator": "=",
+    "value": "0",
+    "logic_group": 2
+  },
+  {
+    "rule_id": "R019",
+    "scheme_id": "TN017",
+    "attribute": "gender",
+    "operator": "=",
+    "value": "female",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R020",
+    "scheme_id": "TN017",
+    "attribute": "first_generation_college",
+    "operator": "=",
+    "value": "yes",
+    "logic_group": 2
+  },
+  {
+    "rule_id": "R021",
+    "scheme_id": "TN017",
+    "attribute": "income_category",
+    "operator": "=",
+    "value": "low",
+    "logic_group": 3
+  },
+  {
+    "rule_id": "R022",
+    "scheme_id": "TN022",
+    "attribute": "school_type",
+    "operator": "=",
+    "value": "government",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R023",
+    "scheme_id": "TN022",
+    "attribute": "class_level",
+    "operator": ">=",
+    "value": "1",
+    "logic_group": 2
+  },
+  {
+    "rule_id": "R024",
+    "scheme_id": "TN022",
+    "attribute": "class_level",
+    "operator": "<=",
+    "value": "12",
+    "logic_group": 3
+  },
+  {
+    "rule_id": "R025",
+    "scheme_id": "TN023",
+    "attribute": "disability_percentage",
+    "operator": ">=",
+    "value": "40",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R026",
+    "scheme_id": "TN024",
+    "attribute": "disability_percentage",
+    "operator": ">=",
+    "value": "40",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R027",
+    "scheme_id": "TN024",
+    "attribute": "income_category",
+    "operator": "=",
+    "value": "low",
+    "logic_group": 2
+  },
+  {
+    "rule_id": "R028",
+    "scheme_id": "TN025",
+    "attribute": "spouse_disability_status",
+    "operator": "=",
+    "value": "yes",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R029",
+    "scheme_id": "TN025",
+    "attribute": "marriage_registered",
+    "operator": "=",
+    "value": "yes",
+    "logic_group": 2
+  },
+  {
+    "rule_id": "R030",
+    "scheme_id": "TN028",
+    "attribute": "disability_status",
+    "operator": "=",
+    "value": "yes",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R031",
+    "scheme_id": "TN029",
+    "attribute": "disability_status",
+    "operator": "=",
+    "value": "yes",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R032",
+    "scheme_id": "TN036",
+    "attribute": "registered_farmer",
+    "operator": "=",
+    "value": "yes",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R033",
+    "scheme_id": "TN040",
+    "attribute": "registered_farmer",
+    "operator": "=",
+    "value": "yes",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R034",
+    "scheme_id": "TN040",
+    "attribute": "landholding_status",
+    "operator": "=",
+    "value": "yes",
+    "logic_group": 2
+  },
+  {
+    "rule_id": "R035",
+    "scheme_id": "TN041",
+    "attribute": "occupation",
+    "operator": "=",
+    "value": "farmer",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R036",
+    "scheme_id": "TN041",
+    "attribute": "notified_crop",
+    "operator": "=",
+    "value": "yes",
+    "logic_group": 2
+  },
+  {
+    "rule_id": "R037",
+    "scheme_id": "TN049",
+    "attribute": "tnpds_ration_card",
+    "operator": "=",
+    "value": "yes",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R038",
+    "scheme_id": "TN049",
+    "attribute": "annual_income",
+    "operator": "<=",
+    "value": "72000",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R039",
+    "scheme_id": "TN051",
+    "attribute": "delivery_location",
+    "operator": "=",
+    "value": "government_hospital",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R040",
+    "scheme_id": "TN053",
+    "attribute": "owns_pucca_house",
+    "operator": "=",
+    "value": "no",
+    "logic_group": 1
+  },
+  {
+    "rule_id": "R041",
+    "scheme_id": "TN053",
+    "attribute": "income_category",
+    "operator": "IN",
+    "value": "EWS,LIG",
+    "logic_group": 2
+  },
+  {
+    "rule_id": "R042",
+    "scheme_id": "TN053",
+    "attribute": "residence_type",
+    "operator": "=",
+    "value": "urban",
+    "logic_group": 3
+  }
+]

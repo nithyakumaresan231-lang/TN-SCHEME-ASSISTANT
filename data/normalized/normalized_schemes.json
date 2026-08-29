@@ -1,0 +1,178 @@
+[
+  {
+    "scheme_id": "TN001",
+    "name_en": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+    "department": "Social Welfare & Women Empowerment",
+    "category": "Pension",
+    "full_text": "The Indira Gandhi National Old Age Pension Scheme provides a monthly pension to destitute senior citizens in Tamil Nadu. Eligibility: applicant must be 60 years of age or above, belong to a Below Poverty Line (BPL) household, be incapacitated to earn a living, have no regular source of income, and own fixed assets valued at less than Rs.50,000.",
+    "source_url": "https://cra.tn.gov.in/eleg_schemes.php"
+  },
+  {
+    "scheme_id": "TN002",
+    "name_en": "Indira Gandhi National Widow Pension Scheme (IGN-WPS)",
+    "department": "Social Welfare & Women Empowerment",
+    "category": "Pension",
+    "full_text": "Provides monthly financial assistance to destitute widows. Eligibility: applicant must be a widow belonging to a Below Poverty Line (BPL) household, without a regular source of income or family support.",
+    "source_url": "https://cra.tn.gov.in/eleg_schemes.php"
+  },
+  {
+    "scheme_id": "TN003",
+    "name_en": "Indira Gandhi National Disability Pension Scheme (IGN-DPS)",
+    "department": "Social Welfare & Women Empowerment",
+    "category": "Pension",
+    "full_text": "Provides monthly pension support to persons with severe disabilities. Eligibility: applicant must have a disability level of 80% or above as certified by a competent medical authority, and belong to a Below Poverty Line (BPL) household.",
+    "source_url": "https://cra.tn.gov.in/eleg_schemes.php"
+  },
+  {
+    "scheme_id": "TN004",
+    "name_en": "Differently Abled Pension Scheme (DAPS)",
+    "department": "Social Welfare & Women Empowerment",
+    "category": "Pension",
+    "full_text": "A state-funded pension for unemployed differently abled persons who do not qualify under the central IGN-DPS criteria. Eligibility: applicant must be differently abled, currently unemployed, and unable to secure regular income.",
+    "source_url": "https://cra.tn.gov.in/eleg_schemes.php"
+  },
+  {
+    "scheme_id": "TN005",
+    "name_en": "Destitute Widow Pension Scheme (State)",
+    "department": "Social Welfare & Women Empowerment",
+    "category": "Pension",
+    "full_text": "A state-funded pension scheme for destitute widows who may not meet the central IGN-WPS eligibility. Eligibility: widow status, absence of adult son above 20 years capable of providing support, and lack of stable income.",
+    "source_url": "https://cra.tn.gov.in/eleg_schemes.php"
+  },
+  {
+    "scheme_id": "TN006",
+    "name_en": "Chief Minister's Uzhavar Pathukappu Thittam (Farmers Security Scheme)",
+    "department": "Agriculture & Farmers Welfare",
+    "category": "Insurance",
+    "full_text": "Provides accident and natural death insurance compensation for registered farmers across Tamil Nadu. Eligibility: applicant must be a registered farmer (landowner or registered tenant cultivator) in the state agriculture department database.",
+    "source_url": "https://landreforms.tn.gov.in/UPT.html"
+  },
+  {
+    "scheme_id": "TN008",
+    "name_en": "Moovalur Ramamirtham Ammaiyar Ninaivu Marriage Assistance Scheme",
+    "department": "Social Welfare & Women Empowerment",
+    "category": "Women & Child Welfare",
+    "full_text": "Provides financial marriage assistance to daughters of poor parents. Eligibility: the bride must have studied at least up to 10th standard, family must belong to an economically weaker section, and the marriage must be registered.",
+    "source_url": "https://salem.nic.in"
+  },
+  {
+    "scheme_id": "TN013",
+    "name_en": "Chief Minister's Girl Child Protection Scheme",
+    "department": "Social Welfare & Women Empowerment",
+    "category": "Women & Child Welfare",
+    "full_text": "A deposit-linked welfare scheme aimed at improving the child sex ratio. Eligibility: applies to families with up to two daughters and no sons, where the family agrees to limit family size.",
+    "source_url": "https://karur.nic.in"
+  },
+  {
+    "scheme_id": "TN014",
+    "name_en": "Cradle Baby Scheme",
+    "department": "Social Welfare & Women Empowerment",
+    "category": "Women & Child Welfare",
+    "full_text": "Allows parents unable to raise an infant to anonymously surrender the baby at designated cradle points. Eligibility: open to any parent/guardian in distress; no means-testing is applied at the point of surrender.",
+    "source_url": "https://karur.nic.in"
+  },
+  {
+    "scheme_id": "TN017",
+    "name_en": "Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme",
+    "department": "Social Welfare & Women Empowerment",
+    "category": "Education",
+    "full_text": "Provides a monthly stipend of approximately Rs.1,000 to first-generation girl students from poor families pursuing higher education in government colleges. Eligibility: girl student, first in her family to attend college, enrolled in a recognized government college, low-income household.",
+    "source_url": "https://schemesinindia.in/schemes/tamil-nadu"
+  },
+  {
+    "scheme_id": "TN022",
+    "name_en": "Free Supply of School Uniforms and Textbooks Scheme",
+    "department": "School Education",
+    "category": "Education",
+    "full_text": "Provides free uniforms, textbooks, and footwear to all students in Tamil Nadu government and government-aided schools, Class 1 through 12. Eligibility: enrollment in a recognized government or government-aided school; universal, no income criteria.",
+    "source_url": "https://mayiladuthurai.nic.in"
+  },
+  {
+    "scheme_id": "TN023",
+    "name_en": "Unique Disability ID Card Scheme (UDID)",
+    "department": "Welfare of Differently Abled Persons",
+    "category": "Disability Welfare",
+    "full_text": "A national identity card issued to persons with disabilities enabling access to disability welfare schemes. Eligibility: any person certified with a disability of 40% or more by a designated medical authority.",
+    "source_url": "https://tirunelveli.nic.in"
+  },
+  {
+    "scheme_id": "TN024",
+    "name_en": "Maintenance Allowance for Differently Abled Persons",
+    "department": "Welfare of Differently Abled Persons",
+    "category": "Disability Welfare",
+    "full_text": "Provides a monthly maintenance allowance to persons with disabilities. Eligibility: certified disability of 40% or above, and belonging to a low-income household without adequate family support.",
+    "source_url": "https://dharmapuri.nic.in"
+  },
+  {
+    "scheme_id": "TN025",
+    "name_en": "Marriage Assistance to Person Marrying a Differently Abled Person",
+    "department": "Welfare of Differently Abled Persons",
+    "category": "Disability Welfare",
+    "full_text": "Provides Rs.25,000 plus 8 grams of gold to a non-disabled person who marries a person with an orthopedic disability. Eligibility: the differently abled spouse must have a certified disability, and the marriage must be legally registered.",
+    "source_url": "https://tiruvannamalai.nic.in"
+  },
+  {
+    "scheme_id": "TN028",
+    "name_en": "Self-Employment Loan Scheme for Differently Abled Persons",
+    "department": "Welfare of Differently Abled Persons",
+    "category": "Disability Welfare",
+    "full_text": "Provides interest-free loans through co-operative banks to differently abled persons wishing to start a self-employment venture. Eligibility: applicant must have a certified disability and a viable business plan.",
+    "source_url": "https://thanjavur.nic.in"
+  },
+  {
+    "scheme_id": "TN029",
+    "name_en": "Aids and Appliances Distribution Scheme",
+    "department": "Welfare of Differently Abled Persons",
+    "category": "Disability Welfare",
+    "full_text": "Provides free distribution of assistive devices including wheelchairs, calipers, artificial limbs, hearing aids, Braille watches, and motorized tricycles. Eligibility: applicant must have a certified disability relevant to the aid requested.",
+    "source_url": "https://dharmapuri.nic.in"
+  },
+  {
+    "scheme_id": "TN036",
+    "name_en": "Chief Minister's Uzhavar Pathukappu Thittam Centres",
+    "department": "Agriculture & Farmers Welfare",
+    "category": "Agriculture",
+    "full_text": "Farmer support centres providing advisory services and welfare scheme facilitation. Eligibility: open to all registered farmers in the respective service area; no income restriction applies.",
+    "source_url": "https://dtnext.in"
+  },
+  {
+    "scheme_id": "TN040",
+    "name_en": "PMKSY — Micro Irrigation Scheme",
+    "department": "Agriculture & Farmers Welfare",
+    "category": "Agriculture",
+    "full_text": "Provides subsidy support for installing drip and sprinkler irrigation systems. Eligibility: applicant must be a registered farmer with landholding records, cultivating crops suitable for micro-irrigation.",
+    "source_url": "https://dharmapuri.nic.in"
+  },
+  {
+    "scheme_id": "TN041",
+    "name_en": "Pradhan Mantri Fasal Bima Yojana (Crop Insurance)",
+    "department": "Agriculture & Farmers Welfare",
+    "category": "Agriculture",
+    "full_text": "A crop insurance scheme protecting farmers against yield loss due to natural calamities. Eligibility: applicant must be a farmer (owner or tenant cultivator) growing notified crops in a notified area.",
+    "source_url": "https://dharmapuri.nic.in"
+  },
+  {
+    "scheme_id": "TN049",
+    "name_en": "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)",
+    "department": "Health and Family Welfare",
+    "category": "Health",
+    "full_text": "Provides cashless health insurance coverage up to Rs.5 lakh per family per year. Eligibility: families holding a Tamil Nadu Public Distribution System (TNPDS) ration card, or families with annual income below Rs.72,000.",
+    "source_url": "https://bankbazaar.com"
+  },
+  {
+    "scheme_id": "TN051",
+    "name_en": "Amma Baby Care Kit Scheme",
+    "department": "Health and Family Welfare",
+    "category": "Health",
+    "full_text": "Provides a free baby care kit valued at approximately Rs.1,000 to every child born in a Tamil Nadu government hospital. Eligibility: applies to all mothers delivering in a government hospital; no income criteria apply.",
+    "source_url": "https://dharmapuri.nic.in"
+  },
+  {
+    "scheme_id": "TN053",
+    "name_en": "PMAY-U Convergence — Free Urban Housing Scheme",
+    "department": "Housing and Urban Development",
+    "category": "Housing",
+    "full_text": "Provides free or subsidized housing to eligible urban poor families. Eligibility: applicant family must not own a pucca house anywhere in India, fall within EWS or LIG income bracket, and reside within urban local body limits.",
+    "source_url": "https://schemesinindia.in/schemes/tamil-nadu"
+  }
+]
